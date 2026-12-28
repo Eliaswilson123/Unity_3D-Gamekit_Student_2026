@@ -7,9 +7,27 @@ public class Scrip : ScriptableObject
 {
     [SerializeField] private EventReference pickupHealthEvent, boxDestroyEvent;
 
-    public void PickupHealthplay()
+    public void PickupHealthPlay()
     {
-        RuntimeManager.PlayOneShot(pickupHealthEvent);
-        
+        if (!pickupHealthEvent.IsNull)
+        {
+            RuntimeManager.PlayOneShot(pickupHealthEvent);
+        }
+        else
+        {
+            Debug.LogWarning("FMOD event missing: pickupHealthEvent");
+        }
+    }
+
+    public void BoxDestroyPlay(Transform objTransform)
+    {
+        if (!boxDestroyEvent.IsNull)
+        {
+            RuntimeManager.PlayOneShot(boxDestroyEvent, objTransform.position);
+        }
+        else
+        {
+            Debug.LogWarning("FMOD event missing: boxDestroyEvent");
+        }
     }
 }

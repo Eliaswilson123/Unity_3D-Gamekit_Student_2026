@@ -12,3 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6619636bb6c92e34aa30b22dcc9a09cb, type: 3}
   m_Name: INTERACTABLES_SCRIPT
   m_EditorClassIdentifier: Assembly-CSharp::INTERACTABLES_SCRIPT
+  pickupHealthEvent:
+    Guid:
+      Data1: -114854769
+      Data2: 1101120214
+      Data3: -1854463853
+      Data4: 1600371655
+    Path: event:/HealthPickUp
+  boxDestroyEvent:
+    Guid:
+      Data1: 1472161014
+      Data2: 1210507185
+      Data3: 1538454450
+      Data4: -1044552764
+    Path: event:/Destructablebox
