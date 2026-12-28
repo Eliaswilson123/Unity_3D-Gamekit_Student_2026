@@ -11,12 +11,11 @@ GameObject:
   - component: {fileID: 4405054866690174}
   - component: {fileID: 20494501241764970}
   - component: {fileID: 124548138023451944}
-  - component: {fileID: 81615106476243140}
   - component: {fileID: 114396374095734118}
   - component: {fileID: 114203780446379988}
+  - component: {fileID: 1516592522235375588}
   - component: {fileID: 114041579122358958}
-  - component: {fileID: 114858556884115054}
-  - component: {fileID: 114821708130241382}
+  - component: {fileID: 3322934893830149149}
   m_Layer: 24
   m_Name: CameraBrain
   m_TagString: MainCamera
@@ -92,14 +91,6 @@ Camera:
   m_StereoSeparation: 0.022
 --- !u!124 &124548138023451944
 Behaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1039473416030948}
-  m_Enabled: 1
---- !u!81 &81615106476243140
-AudioListener:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -200,6 +191,20 @@ MonoBehaviour:
   m_BeforeTransparentBundles: []
   m_BeforeStackBundles: []
   m_AfterStackBundles: []
+--- !u!114 &1516592522235375588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1039473416030948}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioListener
+  nonRigidbodyVelocity: 0
+  attenuationObject: {fileID: 0}
 --- !u!114 &114041579122358958
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -217,7 +222,7 @@ MonoBehaviour:
   blendDistance: 0
   weight: 1
   priority: 0
---- !u!114 &114858556884115054
+--- !u!114 &3322934893830149149
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -226,102 +231,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1039473416030948}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 95fca755b1c294451b70b55d301663b2, type: 3}
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
-  camera: {fileID: 20494501241764970}
-  settings:
-  - minimumQualitySetting: 0
-    nearPlane: 0.3
-    farPlane: 5000
-    distances:
-    - 1526
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 10
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 50
-    - 50
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 100
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-  - minimumQualitySetting: 1
-    nearPlane: 0.3
-    farPlane: 5000
-    distances:
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
-    - 1500
---- !u!114 &114821708130241382
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1039473416030948}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0e5cdd1cf0a0f4c4e8742b8b69eb1ace, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  settings:
-  - profile: {fileID: 0}
-    usedAntiAliasing: 0
-    minimumQualitySetting: 0
-  - profile: {fileID: 0}
-    usedAntiAliasing: 0
-    minimumQualitySetting: 1
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioListener
+  nonRigidbodyVelocity: 0
+  attenuationObject: {fileID: 0}
 --- !u!1 &1050271274822570
 GameObject:
   m_ObjectHideFlags: 0
