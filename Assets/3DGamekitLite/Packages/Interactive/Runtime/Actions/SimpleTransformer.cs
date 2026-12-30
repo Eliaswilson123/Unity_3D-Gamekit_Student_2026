@@ -1,4 +1,7 @@
 using UnityEngine;
+using FMOD.Studio;
+using FMODUnity;
+
 
 namespace Gamekit3D.GameCommands
 {
@@ -28,7 +31,19 @@ namespace Gamekit3D.GameCommands
 
         protected Platform m_Platform;
         
-
+private EventInstance eventInstance;
+public Scrip interactablesAudio;
+private void Update()
+{
+    if(interactablesAudio != null && Input.GetKeyDown(KeyCode.Alpha0))
+    {
+       eventInstance = interactablesAudio.DoorOpen(eventInstance, gameObject);
+    }
+    if (interactablesAudio != null && Input.GetKeyDown(KeyCode.Alpha1))
+    {       
+    interactablesAudio.DoorClose(eventInstance);
+    }
+}
         protected override void Awake()
         {
             base.Awake();

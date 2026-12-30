@@ -5,7 +5,7 @@ using FMODUnity;
 [CreateAssetMenu(fileName = "Scriptable Objects", menuName = "Scriptable Objects/Scrip")]
 public class Scrip : ScriptableObject
 {
-    [SerializeField] private EventReference pickupHealthEvent, boxDestroyEvent;
+    [SerializeField] private EventReference pickupHealthEvent, boxDestroyEvent, doorEvent;
 
     public void PickupHealthPlay()
     {
@@ -29,5 +29,18 @@ public class Scrip : ScriptableObject
         {
             Debug.LogWarning("FMOD event missing: boxDestroyEvent");
         }
+    }
+
+    public EventInstance DoorOpen(EventInstance eventInstance, GameObject obj)
+    {
+        eventInstance = RuntimeManager.CreateInstance(doorEvent);
+        RuntimeManager.AttachInstanceToGameObject(eventInstance, obj, obj.GetComponent<Rigidbody>());
+        eventInstance.start();
+        return eventInstance; 
+    }
+    public void DoorClose(EventInstance  eventInstance)
+    {
+        eventInstance.keyOff();
+        eventInstance.release();
     }
 }

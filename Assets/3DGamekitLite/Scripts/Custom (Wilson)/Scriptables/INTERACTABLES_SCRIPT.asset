@@ -21,8 +21,15 @@ MonoBehaviour:
     Path: event:/HealthPickUp
   boxDestroyEvent:
     Guid:
+      Data1: -616622363
+      Data2: 1247295977
+      Data3: 1343398318
+      Data4: 2133181302
+    Path: event:/BoxDestroy Level 1
+  doorEvent:
+    Guid:
       Data1: 410145381
       Data2: 1235568936
       Data3: 327920018
       Data4: 1842263630
-    Path: event:/Destructablebox 2
+    Path: event:/Door Sound
